@@ -15,6 +15,7 @@ To list available style names (at python prompt)
 
 from __future__ import print_function
 
+import utils.session
 import os
 import sys
 import talib
